@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seedleak"
+version = "0.1.0"
+description = "Find guessable shuffle seeds in your code, and shuffle data safely before release."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["privacy", "data-release", "shuffle", "random-seed", "anonymization"]
+
+[project.urls]
+Homepage = "https://github.com/Flotrpy/seedleak"
+Issues = "https://github.com/Flotrpy/seedleak/issues"
+
+[project.scripts]
+seedleak = "seedleak.__main__:main"
+
+[tool.setuptools]
+packages = ["seedleak"]
